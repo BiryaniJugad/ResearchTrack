@@ -1,0 +1,94 @@
+@page
+@model ResearchTrack.Pages.ResearchGroupPages.CreateModel
+@{
+    ViewData["Title"] = "Add Research Group";
+}
+
+<link rel="stylesheet" href="~/css/masterfile.css" asp-append-version="true" />
+
+<div class="mf-panel">
+
+    <div class="panel-head">
+        <div>
+            <h1 class="form-title">Add Research Group</h1>
+            <div class="muted">Members cannot be changed once the group is created.</div>
+        </div>
+        <a asp-page="./Index" class="btn-inspect">Close</a>
+    </div>
+
+    <form method="post">
+        <div asp-validation-summary="ModelOnly" class="error"></div>
+
+        <div class="label blue sect">GROUP DETAILS</div>
+
+        <label>
+            Tracking No.
+            <input type="text" value="@Model.NextTrackingNo" readonly class="readonly" />
+            <span class="hint">Assigned automatically when the group is saved.</span>
+        </label>
+
+        <label>
+            Manuscript Title <span class="req">*</span>
+            <textarea asp-for="Input.Title" rows="3" placeholder="Enter the full manuscript title"></textarea>
+            <span asp-validation-for="Input.Title" class="error"></span>
+        </label>
+
+        <div class="two">
+            <label>
+                Course Code <span class="req">*</span>
+                <select asp-for="Input.CourseCode" asp-items="Model.CourseCodes">
+                    <option value="">Select course code</option>
+                </select>
+                <span asp-validation-for="Input.CourseCode" class="error"></span>
+            </label>
+            <label>
+                Section <span class="req">*</span>
+                <input asp-for="Input.Section" placeholder="e.g. BSCS - CS701" />
+                <span asp-validation-for="Input.Section" class="error"></span>
+            </label>
+        </div>
+
+        <label>
+            Research Adviser <span class="req">*</span>
+            <input asp-for="Input.Adviser" placeholder="e.g. Dr. Juan A. Dela Cruz" />
+            <span asp-validation-for="Input.Adviser" class="error"></span>
+        </label>
+
+        <hr />
+
+        <div class="label blue sect">GROUP MEMBERS</div>
+
+        <label>
+            Group Leader <span class="req">*</span>
+            <input asp-for="Input.LeaderName" placeholder="Full name of the leader" />
+            <span asp-validation-for="Input.LeaderName" class="error"></span>
+        </label>
+
+        <div class="label sect">MEMBERS</div>
+        <div id="memberList">
+            @foreach (var name in Model.Input.MemberNames)
+            {
+                <div class="slot">
+                    <input type="text" name="Input.MemberNames" value="@name" maxlength="120" placeholder="Member name" />
+                    <button type="button" class="btn-remove" title="Remove member">&times;</button>
+                </div>
+            }
+        </div>
+        <span asp-validation-for="Input.MemberNames" class="error"></span>
+
+        <button type="button" id="addMember" class="btn-add-member">+ Add member</button>
+        <div class="hint">Starts with the leader and two members. Add or remove members as needed. Empty rows are ignored.</div>
+
+        <div class="actions">
+            <a asp-page="./Index" class="btn-cancel">Cancel</a>
+            <button type="submit" class="btn-save">Create Group</button>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <script src="~/js/create-group.js" asp-append-version="true"></script>
+}

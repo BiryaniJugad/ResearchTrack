@@ -1,0 +1,72 @@
+@page "/"
+@model ResearchTrack.Pages.ResearchGroupPages.IndexModel
+@using ResearchTrack.Pages.ResearchGroupPages
+@{
+    ViewData["Title"] = "Research Masterfile";
+}
+
+<link rel="stylesheet" href="~/css/masterfile.css" asp-append-version="true" />
+
+<div class="mf-head">
+    <h1>Research Masterfile</h1>
+    <p>Complete list of @Model.TotalGroups ACT research groups and @Model.TotalStudents student researchers</p>
+</div>
+
+@if (!string.IsNullOrEmpty(Model.Message))
+{
+    <div class="mf-toast">@Model.Message</div>
+}
+
+<div class="mf-card mf-search">
+    <form method="get" class="search-form">
+        <input type="text" name="Search" value="@Model.Search"
+               placeholder="Search Tracking No., Leader, Member, Section, or Manuscript Title..." />
+    </form>
+    <a asp-page="./Create" class="btn-add">+ Add Group</a>
+</div>
+
+<div class="mf-card mf-table-wrap">
+    <table class="mf-table">
+        <thead>
+            <tr>
+                <th>Tracking &amp; Section</th>
+                <th>Leader &amp; Members</th>
+                <th>Manuscript Title</th>
+                <th>Scores &amp; Status</th>
+                <th class="right">Details</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var g in Model.Groups)
+            {
+                <tr>
+                    <td>
+                        <span class="track">#@g.TrackingNo</span>
+                        <div class="strong">@g.CourseCode · @g.Section</div>
+                    </td>
+                    <td>
+                        <div class="strong">@g.Leader?.Name</div>
+                        <span class="chip">+@Math.Max(0, g.Members.Count - 1) members</span>
+                    </td>
+                    <td class="title-cell">
+                        <div class="strong">@g.Title</div>
+                        <div class="muted">Adviser: @g.Adviser</div>
+                    </td>
+                    <td>
+                        <div class="scores">
+                            <b>@(g.Similarity?.ToString() ?? "–")% Sim</b> · @(g.AiScore?.ToString() ?? "–")% AI
+                        </div>
+                        <span class="status @StatusUi.Css(g.Status)">@StatusUi.Label(g.Status)</span>
+                    </td>
+                    <td class="right">
+                        <a class="btn-inspect" asp-page="./Details" asp-route-id="@g.Id">Inspect</a>
+                    </td>
+                </tr>
+            }
+            @if (!Model.Groups.Any())
+            {
+                <tr><td colspan="5" class="empty">No research groups found.</td></tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,290 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|d:\\jaspher\\codes\\researchtrack\\researchtrack\\pages\\researchgrouppages\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|solutionrelative:pages\\researchgrouppages\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|d:\\jaspher\\codes\\researchtrack\\researchtrack\\wwwroot\\css\\masterfile.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|solutionrelative:wwwroot\\css\\masterfile.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|d:\\jaspher\\codes\\researchtrack\\researchtrack\\wwwroot\\js\\create-group.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|solutionrelative:wwwroot\\js\\create-group.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|d:\\jaspher\\codes\\researchtrack\\researchtrack\\pages\\researchgrouppages\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|solutionrelative:pages\\researchgrouppages\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|d:\\jaspher\\codes\\researchtrack\\researchtrack\\pages\\researchgrouppages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|solutionrelative:pages\\researchgrouppages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|d:\\jaspher\\codes\\researchtrack\\researchtrack\\pages\\researchgrouppages\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|solutionrelative:pages\\researchgrouppages\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|d:\\jaspher\\codes\\researchtrack\\researchtrack\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|d:\\jaspher\\codes\\researchtrack\\researchtrack\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|d:\\jaspher\\codes\\researchtrack\\researchtrack\\models\\masterfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|solutionrelative:models\\masterfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|d:\\jaspher\\codes\\researchtrack\\researchtrack\\pages\\researchgrouppages\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|solutionrelative:pages\\researchgrouppages\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|d:\\jaspher\\codes\\researchtrack\\researchtrack\\pages\\researchgrouppages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|solutionrelative:pages\\researchgrouppages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|d:\\jaspher\\codes\\researchtrack\\researchtrack\\data\\researchtrackcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|solutionrelative:data\\researchtrackcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Migrations\\20261123111717_CreateInitial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20261123111717_CreateInitial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|d:\\jaspher\\codes\\researchtrack\\researchtrack\\pages\\researchgrouppages\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|solutionrelative:pages\\researchgrouppages\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|d:\\jaspher\\codes\\researchtrack\\researchtrack\\pages\\researchgrouppages\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{96D5529D-3660-4281-A76E-02739C59328C}|ResearchTrack.csproj|solutionrelative:pages\\researchgrouppages\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "create-group.js",
+              "DocumentMoniker": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\wwwroot\\js\\create-group.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\create-group.js",
+              "ToolTip": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\wwwroot\\js\\create-group.js",
+              "RelativeToolTip": "wwwroot\\js\\create-group.js",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-11-23T11:51:43.879Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\ResearchGroupPages\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\ResearchGroupPages\\Create.cshtml.cs",
+              "ToolTip": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\ResearchGroupPages\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\ResearchGroupPages\\Create.cshtml.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAawDoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T11:49:46.708Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T11:43:45.508Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-23T11:38:27.251Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ResearchTrackContext.cs",
+              "DocumentMoniker": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Data\\ResearchTrackContext.cs",
+              "RelativeDocumentMoniker": "Data\\ResearchTrackContext.cs",
+              "ToolTip": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Data\\ResearchTrackContext.cs",
+              "RelativeToolTip": "Data\\ResearchTrackContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T11:33:24.818Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\ResearchGroupPages\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\ResearchGroupPages\\Details.cshtml.cs",
+              "ToolTip": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\ResearchGroupPages\\Details.cshtml.cs",
+              "RelativeToolTip": "Pages\\ResearchGroupPages\\Details.cshtml.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAADgv0AAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T11:30:31.486Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\ResearchGroupPages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\ResearchGroupPages\\Index.cshtml.cs",
+              "ToolTip": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\ResearchGroupPages\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\ResearchGroupPages\\Index.cshtml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAUwCYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T11:30:16.673Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "masterfile.css",
+              "DocumentMoniker": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\wwwroot\\css\\masterfile.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\masterfile.css",
+              "ToolTip": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\wwwroot\\css\\masterfile.css",
+              "RelativeToolTip": "wwwroot\\css\\masterfile.css",
+              "ViewState": "AgIAAMEAAAAAAAAAAAAowMkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-23T11:29:46.662Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20261123111717_CreateInitial.cs",
+              "DocumentMoniker": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Migrations\\20261123111717_CreateInitial.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261123111717_CreateInitial.cs",
+              "ToolTip": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Migrations\\20261123111717_CreateInitial.cs",
+              "RelativeToolTip": "Migrations\\20261123111717_CreateInitial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T11:17:18.252Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\ResearchGroupPages\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Pages\\ResearchGroupPages\\Edit.cshtml",
+              "ToolTip": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\ResearchGroupPages\\Edit.cshtml",
+              "RelativeToolTip": "Pages\\ResearchGroupPages\\Edit.cshtml",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAnwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T11:16:26.393Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\ResearchGroupPages\\Details.cshtml",
+              "RelativeDocumentMoniker": "Pages\\ResearchGroupPages\\Details.cshtml",
+              "ToolTip": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\ResearchGroupPages\\Details.cshtml",
+              "RelativeToolTip": "Pages\\ResearchGroupPages\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T11:16:11.302Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\ResearchGroupPages\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Pages\\ResearchGroupPages\\Delete.cshtml",
+              "ToolTip": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\ResearchGroupPages\\Delete.cshtml",
+              "RelativeToolTip": "Pages\\ResearchGroupPages\\Delete.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAvwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T11:16:00.797Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\ResearchGroupPages\\Create.cshtml",
+              "RelativeDocumentMoniker": "Pages\\ResearchGroupPages\\Create.cshtml",
+              "ToolTip": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\ResearchGroupPages\\Create.cshtml",
+              "RelativeToolTip": "Pages\\ResearchGroupPages\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T11:09:09.536Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\ResearchGroupPages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\ResearchGroupPages\\Index.cshtml",
+              "ToolTip": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Pages\\ResearchGroupPages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\ResearchGroupPages\\Index.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAmwBkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-23T11:06:54.042Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Masterfile.cs",
+              "DocumentMoniker": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Models\\Masterfile.cs",
+              "RelativeDocumentMoniker": "Models\\Masterfile.cs",
+              "ToolTip": "D:\\JASPHER\\CODES\\ResearchTrack\\ResearchTrack\\Models\\Masterfile.cs",
+              "RelativeToolTip": "Models\\Masterfile.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAMwBMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T11:02:29.524Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

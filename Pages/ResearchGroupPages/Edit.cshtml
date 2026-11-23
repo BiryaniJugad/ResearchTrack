@@ -1,0 +1,90 @@
+@page
+@model ResearchTrack.Pages.ResearchGroupPages.EditModel
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>ResearchGroup</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="ResearchGroup.Id" />
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="ResearchGroup.TrackingNo" class="control-label"></label>
+                <input asp-for="ResearchGroup.TrackingNo" class="form-control" aria-required="true"/>
+                <span asp-validation-for="ResearchGroup.TrackingNo" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ResearchGroup.Status" class="control-label"></label>
+                <input asp-for="ResearchGroup.Status" class="form-control" />
+                <span asp-validation-for="ResearchGroup.Status" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ResearchGroup.AiScore" class="control-label"></label>
+                <input asp-for="ResearchGroup.AiScore" class="form-control" />
+                <span asp-validation-for="ResearchGroup.AiScore" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ResearchGroup.Similarity" class="control-label"></label>
+                <input asp-for="ResearchGroup.Similarity" class="form-control" />
+                <span asp-validation-for="ResearchGroup.Similarity" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ResearchGroup.Remarks" class="control-label"></label>
+                <input asp-for="ResearchGroup.Remarks" class="form-control" />
+                <span asp-validation-for="ResearchGroup.Remarks" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="ResearchGroup.Title" class="control-label"></label>
+                <input asp-for="ResearchGroup.Title" class="form-control" aria-required="true"/>
+                <span asp-validation-for="ResearchGroup.Title" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="ResearchGroup.CourseCode" class="control-label"></label>
+                <input asp-for="ResearchGroup.CourseCode" class="form-control" aria-required="true"/>
+                <span asp-validation-for="ResearchGroup.CourseCode" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="ResearchGroup.Section" class="control-label"></label>
+                <input asp-for="ResearchGroup.Section" class="form-control" aria-required="true"/>
+                <span asp-validation-for="ResearchGroup.Section" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <span class="text-danger">*</span>
+                <label asp-for="ResearchGroup.Adviser" class="control-label"></label>
+                <input asp-for="ResearchGroup.Adviser" class="form-control" aria-required="true"/>
+                <span asp-validation-for="ResearchGroup.Adviser" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ResearchGroup.Members" class="control-label"></label>
+                <input asp-for="ResearchGroup.Members" class="form-control" />
+                <span asp-validation-for="ResearchGroup.Members" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ResearchGroup.Leader" class="control-label"></label>
+                <input asp-for="ResearchGroup.Leader" class="form-control" />
+                <span asp-validation-for="ResearchGroup.Leader" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="./Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

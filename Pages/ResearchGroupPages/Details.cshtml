@@ -1,0 +1,81 @@
+@page "{id:int}"
+@model ResearchTrack.Pages.ResearchGroupPages.DetailsModel
+@using ResearchTrack.Models
+@using ResearchTrack.Pages.ResearchGroupPages
+@{
+    ViewData["Title"] = "Group #" + Model.Group.TrackingNo;
+}
+
+<link rel="stylesheet" href="~/css/masterfile.css" asp-append-version="true" />
+
+<div class="mf-panel">
+
+    <div class="panel-head">
+        <div>
+            <span class="track">#@Model.Group.TrackingNo</span>
+            <strong>@Model.Group.Section</strong>
+            <div class="muted">Course Code @Model.Group.CourseCode · Adviser: @Model.Group.Adviser</div>
+        </div>
+        <a asp-page="./Index" class="btn-inspect">Close</a>
+    </div>
+
+    <div class="box">
+        <div class="box-top">
+            <span class="label">MANUSCRIPT TITLE</span>
+            <span class="status @StatusUi.Css(Model.Group.Status)">@StatusUi.Label(Model.Group.Status)</span>
+        </div>
+        <h2>@Model.Group.Title</h2>
+    </div>
+
+    <div class="label sect">GROUP MEMBERS (@Model.Group.Members.Count)</div>
+    @foreach (var m in Model.Group.Members.OrderByDescending(x => x.IsLeader).ThenBy(x => x.Id))
+    {
+        <div class="member">
+            <span class="strong">@m.Name</span>
+            @if (m.IsLeader)
+            {
+                <span class="leader">Leader</span>
+            }
+        </div>
+    }
+
+    <hr />
+
+    <form method="post">
+        <div class="label blue sect">UPDATE STATUS &amp; EVALUATION</div>
+        <div asp-validation-summary="ModelOnly" class="error"></div>
+
+        <label>
+            Official Status
+            <select asp-for="Input.Status" asp-items="Html.GetEnumSelectList<GroupStatus>()"></select>
+        </label>
+
+        <div class="two">
+            <label>
+                Similarity (%)
+                <input asp-for="Input.Similarity" type="number" min="0" max="100" />
+                <span asp-validation-for="Input.Similarity" class="error"></span>
+            </label>
+            <label>
+                AI Score (%)
+                <input asp-for="Input.AiScore" type="number" min="0" max="100" />
+                <span asp-validation-for="Input.AiScore" class="error"></span>
+            </label>
+        </div>
+
+        <label>
+            Evaluator Remarks
+            <textarea asp-for="Input.Remarks" rows="4"></textarea>
+            <span asp-validation-for="Input.Remarks" class="error"></span>
+        </label>
+
+        <div class="actions">
+            <a asp-page="./Index" class="btn-cancel">Cancel</a>
+            <button type="submit" class="btn-save">Save Changes</button>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
