@@ -1,0 +1,41 @@
+﻿@page
+@model ResearchTrack.Pages.Account.LoginModel
+@{
+    ViewData["Title"] = "Log in";
+}
+
+<link rel="stylesheet" href="~/css/masterfile.css" asp-append-version="true" />
+
+<div class="mf-panel">
+    <h1 class="form-title">Log in</h1>
+    <div class="muted">ACT Office of Research</div>
+
+    <form method="post">
+        <div asp-validation-summary="ModelOnly" class="error"></div>
+
+        <label>Email
+            <input asp-for="Input.Email" type="email" autocomplete="username" />
+            <span asp-validation-for="Input.Email" class="error"></span>
+        </label>
+
+        <label>Password
+            <input asp-for="Input.Password" type="password" autocomplete="current-password" />
+            <span asp-validation-for="Input.Password" class="error"></span>
+        </label>
+
+        <label class="check">
+            <input asp-for="Input.RememberMe" type="checkbox" /> Remember me
+        </label>
+
+        <div class="actions">
+            <button type="submit" class="btn-save">Log in</button>
+        </div>
+    </form>
+
+    <hr />
+    <div class="muted">New research group? <a asp-page="./Register">Register here</a></div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

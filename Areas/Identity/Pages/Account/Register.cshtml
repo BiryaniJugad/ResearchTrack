@@ -1,0 +1,109 @@
+﻿@page
+@model ResearchTrack.Pages.Account.RegisterModel
+@{
+    ViewData["Title"] = "Register Research Group";
+}
+
+<link rel="stylesheet" href="~/css/masterfile.css" asp-append-version="true" />
+
+<div class="mf-panel">
+
+    <h1 class="form-title">Register Your Research Group</h1>
+    <div class="muted">Already registered? <a asp-page="./Login">Log in</a></div>
+
+    <form method="post" enctype="multipart/form-data">
+        <div asp-validation-summary="ModelOnly" class="error"></div>
+
+        <div class="label blue sect">GROUP MEMBERS</div>
+
+        <label>Leader Name <span class="req">*</span>
+            <input asp-for="Input.LeaderName" placeholder="Full name of the group leader" />
+            <span asp-validation-for="Input.LeaderName" class="error"></span>
+        </label>
+
+        <div class="label sect">MEMBERS</div>
+        <div id="memberList">
+            @foreach (var name in Model.Input.MemberNames)
+            {
+                <div class="slot">
+                    <input type="text" name="Input.MemberNames" value="@name" maxlength="120" placeholder="Member name" />
+                    <button type="button" class="btn-remove" title="Remove member">&times;</button>
+                </div>
+            }
+        </div>
+        <span asp-validation-for="Input.MemberNames" class="error"></span>
+        <button type="button" id="addMember" class="btn-add-member">+ Add member</button>
+        <div class="hint">Empty rows are ignored. Members cannot be changed after registration.</div>
+
+        <hr />
+
+        <div class="label blue sect">RESEARCH DETAILS</div>
+
+        <label>Research Title <span class="req">*</span>
+            <textarea asp-for="Input.ResearchTitle" rows="3" placeholder="Enter the full manuscript title"></textarea>
+            <span asp-validation-for="Input.ResearchTitle" class="error"></span>
+        </label>
+
+        <label>Adviser <span class="req">*</span>
+            <input asp-for="Input.Adviser" placeholder="Name of your research adviser" />
+            <span asp-validation-for="Input.Adviser" class="error"></span>
+        </label>
+
+        <div class="two">
+            <label>Course Code <span class="req">*</span>
+                <select asp-for="Input.CourseCode" asp-items="Model.CourseCodes">
+                    <option value="">Select course code</option>
+                </select>
+                <span asp-validation-for="Input.CourseCode" class="error"></span>
+            </label>
+            <label>Section <span class="req">*</span>
+                <input asp-for="Input.Section" placeholder="e.g. BSCS - CS701" />
+                <span asp-validation-for="Input.Section" class="error"></span>
+            </label>
+        </div>
+
+        <label>Semester Year <span class="req">*</span>
+            <select asp-for="Input.SemesterYear" asp-items="Model.SemesterYears">
+                <option value="">Select semester</option>
+            </select>
+            <span asp-validation-for="Input.SemesterYear" class="error"></span>
+        </label>
+
+        <label>Study Load <span class="req">*</span>
+            <input asp-for="Input.StudyLoad" type="file" accept=".pdf,.jpg,.jpeg,.png" />
+            <span class="hint">PDF, JPG or PNG, up to 5 MB.</span>
+            <span asp-validation-for="Input.StudyLoad" class="error"></span>
+        </label>
+
+        <hr />
+
+        <div class="label blue sect">LOGIN ACCOUNT</div>
+
+        <label>Email <span class="req">*</span>
+            <input asp-for="Input.Email" type="email" autocomplete="username" placeholder="Email address of the leader" />
+            <span asp-validation-for="Input.Email" class="error"></span>
+        </label>
+
+        <div class="two">
+            <label>Password <span class="req">*</span>
+                <input asp-for="Input.Password" type="password" autocomplete="new-password" />
+                <span asp-validation-for="Input.Password" class="error"></span>
+            </label>
+            <label>Confirm Password <span class="req">*</span>
+                <input asp-for="Input.ConfirmPassword" type="password" autocomplete="new-password" />
+                <span asp-validation-for="Input.ConfirmPassword" class="error"></span>
+            </label>
+        </div>
+        <div class="hint">At least 8 characters with an uppercase letter, a lowercase letter and a number.</div>
+
+        <div class="actions">
+            <a asp-page="./Login" class="btn-cancel">Cancel</a>
+            <button type="submit" class="btn-save">Register</button>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+    <script src="~/js/create-group.js" asp-append-version="true"></script>
+}

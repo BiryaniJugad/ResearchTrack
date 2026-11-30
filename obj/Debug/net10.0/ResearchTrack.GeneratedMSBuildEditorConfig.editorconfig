@@ -17,60 +17,91 @@ build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.TargetFrameworkIdentifier = .NETCoreApp
 build_property.TargetFrameworkVersion = v10.0
-build_property.EntryPointFilePath = 
 build_property.RootNamespace = ResearchTrack
 build_property.RootNamespace = ResearchTrack
-build_property.ProjectDir = D:\JASPHER\CODES\ResearchTrack\ResearchTrack\
+build_property.ProjectDir = C:\Users\me\Desktop\Codiz\Codes\ResearchTrack\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
-build_property.RazorLangVersion = 10.0
+build_property.RazorLangVersion = 9.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = D:\JASPHER\CODES\ResearchTrack\ResearchTrack
+build_property.MSBuildProjectDirectory = C:\Users\me\Desktop\Codiz\Codes\ResearchTrack
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[D:/JASPHER/CODES/ResearchTrack/ResearchTrack/Pages/Error.cshtml]
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Areas/Identity/Pages/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Areas/Identity/Pages/Account/Logout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxMb2dvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Areas/Identity/Pages/Account/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Areas/Identity/Pages/Account/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxfVmlld0ltcG9ydHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Areas/Identity/Pages/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZhbGlkYXRpb25TY3JpcHRzUGFydGlhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Areas/Identity/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Areas/Identity/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Pages/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/JASPHER/CODES/ResearchTrack/ResearchTrack/Pages/Privacy.cshtml]
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Pages/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/JASPHER/CODES/ResearchTrack/ResearchTrack/Pages/ResearchGroupPages/Create.cshtml]
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Pages/ResearchGroupPages/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVzZWFyY2hHcm91cFBhZ2VzXENyZWF0ZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/JASPHER/CODES/ResearchTrack/ResearchTrack/Pages/ResearchGroupPages/Delete.cshtml]
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Pages/ResearchGroupPages/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVzZWFyY2hHcm91cFBhZ2VzXERlbGV0ZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/JASPHER/CODES/ResearchTrack/ResearchTrack/Pages/ResearchGroupPages/Details.cshtml]
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Pages/ResearchGroupPages/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVzZWFyY2hHcm91cFBhZ2VzXERldGFpbHMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/JASPHER/CODES/ResearchTrack/ResearchTrack/Pages/ResearchGroupPages/Edit.cshtml]
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Pages/ResearchGroupPages/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVzZWFyY2hHcm91cFBhZ2VzXEVkaXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/JASPHER/CODES/ResearchTrack/ResearchTrack/Pages/ResearchGroupPages/Index.cshtml]
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Pages/ResearchGroupPages/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVzZWFyY2hHcm91cFBhZ2VzXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/JASPHER/CODES/ResearchTrack/ResearchTrack/Pages/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Pages/Shared/_LoginPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9Mb2dpblBhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Pages/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/JASPHER/CODES/ResearchTrack/ResearchTrack/Pages/_ViewImports.cshtml]
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Pages/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/JASPHER/CODES/ResearchTrack/ResearchTrack/Pages/_ViewStart.cshtml]
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Pages/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/JASPHER/CODES/ResearchTrack/ResearchTrack/Pages/Shared/_Layout.cshtml]
+[C:/Users/me/Desktop/Codiz/Codes/ResearchTrack/Pages/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-g6uv8f92tb

@@ -15,7 +15,7 @@ public enum GroupStatus
     [Display(Name = "DONE")] Done
 }
 
-// A row on the Masterfile. A group appears here only once it is submitted,
+// A row on the Masterfile. A group appears here only once it is submitted (registered),
 // so its members are final and are not edited by any user afterwards.
 [Index(nameof(TrackingNo), IsUnique = true)]
 public class ResearchGroup
@@ -40,14 +40,14 @@ public class ResearchGroup
     [StringLength(1000)]
     public string? Remarks { get; set; }
 
-    // ---------- Submitted by STUDENTS ----------
+    // ---------- Submitted by STUDENTS (registration form) ----------
     [Required, StringLength(300)]
     [Display(Name = "Manuscript Title")]
     public string Title { get; set; } = "";
 
-    [Required, StringLength(2)]
+    [Required, StringLength(10)]                            // BSCS, BSIT, BSHM, BSTM (was 2 characters)
     [Display(Name = "Course Code")]
-    public string CourseCode { get; set; } = "";            // A1, B1, C1, C2, D1
+    public string CourseCode { get; set; } = "";
 
     [Required, StringLength(50)]
     public string Section { get; set; } = "";               // e.g. BSCS - CS701
@@ -55,7 +55,23 @@ public class ResearchGroup
     [Required, StringLength(120)]
     public string Adviser { get; set; } = "";
 
-    // Leader + members. The submission form starts with 3 slots and lets the leader add or remove
+    [StringLength(40)]
+    [Display(Name = "Semester Year")]
+    public string? SemesterYear { get; set; }               // e.g. First Semester 2025-2026
+
+    // Study load upload. The file itself is saved on disk (App_Data/StudyLoads), not in the database.
+    [StringLength(200)]
+    [Display(Name = "Study Load")]
+    public string? StudyLoadFileName { get; set; }          // original file name, for display
+
+    [StringLength(100)]
+    public string? StudyLoadStoredName { get; set; }        // random file name on disk
+
+    // The login account of the group leader (ApplicationUser.Id). The leader's email lives on that account.
+    [StringLength(450)]
+    public string? LeaderUserId { get; set; }
+
+    // Leader + members. The form starts with 3 slots and lets the leader add or remove
     // slots before submitting. Once saved, the list is not changed.
     public ICollection<GroupMember> Members { get; set; } = new List<GroupMember>();
 
